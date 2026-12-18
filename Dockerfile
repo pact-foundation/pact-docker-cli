@@ -13,16 +13,16 @@ ADD docker/gemrc /root/.gemrc
 ADD docker/pact /usr/local/bin/pact
 
 RUN apk update \
-  && apk add ruby=3.4.9-r0 \
-             ca-certificates=20260611-r0 \
+  && apk add ruby=3.4.13-r0 \
+             ca-certificates=20261020-r0 \
              libressl \
              less \
              git \
   && apk add --virtual "build-dependencies" \
              build-base=0.5-r4 \
-             ruby-dev=3.4.9-r0 \
+             ruby-dev=3.4.13-r0 \
              libressl-dev \
-             ruby-rdoc=3.4.9-r0 \
+             ruby-rdoc=3.4.13-r0 \
   && gem install bundler -v "~>2.6" \
   && bundler -v \
   && bundle config build.nokogiri --use-system-libraries \
