@@ -1,6 +1,6 @@
 services:
   api:
-    image: ruby:3.4-alpine@sha256:9dcabcff41be1383e226da7504827406e535d3b694763881608240759dc68cdc
+    image: ruby:4.0-alpine@sha256:2683bb75460193a2a7c3bb63189929587a224bcdeeb01247361350a588969208
     environment:
       # Setting the response body as an environment variable is just a way
       # to get around the multiple layers of nested quotes in the command!
