@@ -45,7 +45,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "pact-mock_service"
   spec.add_dependency "pact-provider-verifier"
   spec.add_dependency "pact_broker-client", "~> 1.28"
-  spec.add_dependency "json", "~>2.19" # must match native lib install in the Dockerfile
+  spec.add_dependency "json", "~>3.0" # must match native lib install in the Dockerfile
   spec.add_dependency "bigdecimal", "~>4.1" # must match native lib install in the Dockerfile
   spec.add_dependency "io-console", "~>0.8" # must match native lib install in the Dockerfile
 
