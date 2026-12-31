@@ -132,7 +132,7 @@ GEM
     rake (13.4.2)
     readline (0.0.4)
       reline
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.0)
     reline (0.6.3)
       io-console (~> 0.5)
     rspec (3.13.2)
